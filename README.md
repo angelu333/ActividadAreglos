@@ -1,11 +1,20 @@
 # Práctica de Arreglos - Aplicación de Escritorio C#
 
 ## Descripción
-Aplicación de escritorio desarrollada en C# con Windows Forms que implementa tres ejercicios fundamentales sobre arreglos y matrices:
+Aplicación de escritorio desarrollada en C# con Windows Forms que implementa **9 ejercicios** fundamentales sobre arreglos y matrices:
 
+### Ejercicios Originales:
 1. **Contar Ceros en Arreglo**: Cuenta cuántos ceros aparecen en cada renglón del arreglo
 2. **Cuadrado Mágico**: Verifica si una matriz es un cuadrado mágico
 3. **Operaciones con Matrices**: Realiza operaciones básicas entre matrices (suma, resta, multiplicación, división)
+4. **Matriz Identidad**: Trabajo con matrices identidad
+5. **Cálculo 5x10**: Operaciones específicas con matrices 5x10
+6. **Análisis de Ventas**: Análisis de datos de ventas
+
+### Ejercicios Nuevos (Alta Complejidad):
+7. **Análisis de Calificaciones**: Procesamiento estadístico completo de calificaciones de alumnos
+8. **Lógica de Buscaminas**: Simulación del algoritmo de cálculo de minas adyacentes
+9. **Sistema de Reserva de Asientos**: Sistema completo de gestión de reservas para salas
 
 ## Características Técnicas
 
@@ -46,24 +55,60 @@ PracticaArreglos/
 
 ## Ejercicios Implementados
 
-### Ejercicio 1: Contar Ceros en Arreglo
+### Ejercicios Originales (1-6)
+
+#### Ejercicio 1: Contar Ceros en Arreglo
 - **Entrada**: Números como strings (uno por línea o separados por comas)
 - **Proceso**: Cuenta cuántos ceros aparecen en cada renglón del arreglo
 - **Salida**: Conteo de ceros por renglón y total general
 - **Ejemplo**: `02576, 00038, 29634` → Renglón 1: 1 cero, Renglón 2: 3 ceros, Renglón 3: 0 ceros
 
-### Ejercicio 2: Cuadrado Mágico
+#### Ejercicio 2: Cuadrado Mágico
 - **Entrada**: Matriz cuadrada de números
 - **Proceso**: Verifica si la suma de filas, columnas y diagonales es igual
 - **Salida**: Confirmación si es cuadrado mágico y todas las sumas
 - **Tamaños soportados**: 3x3, 4x4, 5x5
 - **Ejemplo incluido**: Matriz 3x3 clásica
 
-### Ejercicio 3: Operaciones con Matrices
+#### Ejercicio 3: Operaciones con Matrices
 - **Entrada**: Dos matrices en formato `1,2;3,4`
 - **Operaciones**: Suma, Resta, Multiplicación, División elemento por elemento
 - **Proceso**: Validación de dimensiones y cálculo según operación
 - **Salida**: Matriz resultado formateada
+
+#### Ejercicios 4-6: Matriz Identidad, Cálculo 5x10, Análisis de Ventas
+- Implementaciones específicas para diferentes tipos de operaciones con matrices
+
+### Ejercicios Nuevos de Alta Complejidad (7-9)
+
+#### Ejercicio 7: Análisis de Calificaciones
+- **Entrada**: Matriz de calificaciones (filas=alumnos, columnas=parciales)
+- **Proceso**: 
+  - Cálculo de promedios por alumno
+  - Identificación de promedios más alto y más bajo
+  - Conteo de calificaciones reprobadas (< 7.0)
+  - Distribución por rangos (0-4.9, 5.0-5.9, 6.0-6.9, 7.0-7.9, 8.0-8.9, 9.0-10.0)
+- **Salida**: Estadísticas completas y análisis detallado
+- **Características**: Interfaz con DataGridView, validación de calificaciones (0-10), generación de ejemplos
+
+#### Ejercicio 8: Lógica de Buscaminas
+- **Entrada**: Dimensiones del tablero (3x3 a 20x20) y número de minas
+- **Proceso**:
+  - Creación de tablero con minas colocadas aleatoriamente
+  - Cálculo de minas adyacentes para cada celda (8 direcciones)
+  - Algoritmo de búsqueda en 8 direcciones (horizontal, vertical, diagonal)
+- **Salida**: Tablero completo con minas (*) y números de minas adyacentes
+- **Características**: Visualización con colores, estadísticas del tablero, explicación de la lógica
+
+#### Ejercicio 9: Sistema de Reserva de Asientos
+- **Entrada**: Dimensiones de la sala (3x3 a 20x30) y operaciones de reserva
+- **Proceso**:
+  - Gestión de estado de asientos (Libre/Ocupado)
+  - Reserva de asientos individuales y consecutivos
+  - Búsqueda automática de asientos consecutivos disponibles
+  - Liberación de asientos reservados
+- **Salida**: Estado actualizado de la sala con estadísticas de ocupación
+- **Características**: Interfaz visual con colores, validación de disponibilidad, generación de ejemplos
 
 ## Instrucciones de Uso
 

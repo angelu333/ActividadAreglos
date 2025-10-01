@@ -47,6 +47,24 @@ namespace PracticaArreglos.Forms
             frmEjercicio6.ShowDialog();
         }
 
+        private void btnEjercicio7_Click(object sender, EventArgs e)
+        {
+            var frmEjercicio7 = new frmAnalisisCalificaciones();
+            frmEjercicio7.ShowDialog();
+        }
+
+        private void btnEjercicio8_Click(object sender, EventArgs e)
+        {
+            var frmEjercicio8 = new frmBuscaminas();
+            frmEjercicio8.ShowDialog();
+        }
+
+        private void btnEjercicio9_Click(object sender, EventArgs e)
+        {
+            var frmEjercicio9 = new frmSistemaReservas();
+            frmEjercicio9.ShowDialog();
+        }
+
         private void btnSalir_Click(object sender, EventArgs e)
         {
             Application.Exit();

@@ -22,6 +22,9 @@ namespace PracticaArreglos.Forms
             this.btnEjercicio4 = new System.Windows.Forms.Button();
             this.btnEjercicio5 = new System.Windows.Forms.Button();
             this.btnEjercicio6 = new System.Windows.Forms.Button();
+            this.btnEjercicio7 = new System.Windows.Forms.Button();
+            this.btnEjercicio8 = new System.Windows.Forms.Button();
+            this.btnEjercicio9 = new System.Windows.Forms.Button();
             this.btnSalir = new System.Windows.Forms.Button();
             this.lblDescripcion = new System.Windows.Forms.Label();
             this.SuspendLayout();
@@ -116,14 +119,53 @@ namespace PracticaArreglos.Forms
             this.btnEjercicio6.Click += new System.EventHandler(this.btnEjercicio6_Click);
             this.btnEjercicio6.Anchor = System.Windows.Forms.AnchorStyles.None;
             // 
+            // btnEjercicio7
+            // 
+            this.btnEjercicio7.BackColor = System.Drawing.Color.LightCyan;
+            this.btnEjercicio7.Font = new System.Drawing.Font("Arial", 12F);
+            this.btnEjercicio7.Location = new System.Drawing.Point(150, 520);
+            this.btnEjercicio7.Name = "btnEjercicio7";
+            this.btnEjercicio7.Size = new System.Drawing.Size(200, 50);
+            this.btnEjercicio7.TabIndex = 7;
+            this.btnEjercicio7.Text = "Ejercicio 7: Análisis Calificaciones";
+            this.btnEjercicio7.UseVisualStyleBackColor = false;
+            this.btnEjercicio7.Click += new System.EventHandler(this.btnEjercicio7_Click);
+            this.btnEjercicio7.Anchor = System.Windows.Forms.AnchorStyles.None;
+            // 
+            // btnEjercicio8
+            // 
+            this.btnEjercicio8.BackColor = System.Drawing.Color.LightSalmon;
+            this.btnEjercicio8.Font = new System.Drawing.Font("Arial", 12F);
+            this.btnEjercicio8.Location = new System.Drawing.Point(150, 590);
+            this.btnEjercicio8.Name = "btnEjercicio8";
+            this.btnEjercicio8.Size = new System.Drawing.Size(200, 50);
+            this.btnEjercicio8.TabIndex = 8;
+            this.btnEjercicio8.Text = "Ejercicio 8: Lógica Buscaminas";
+            this.btnEjercicio8.UseVisualStyleBackColor = false;
+            this.btnEjercicio8.Click += new System.EventHandler(this.btnEjercicio8_Click);
+            this.btnEjercicio8.Anchor = System.Windows.Forms.AnchorStyles.None;
+            // 
+            // btnEjercicio9
+            // 
+            this.btnEjercicio9.BackColor = System.Drawing.Color.LightSeaGreen;
+            this.btnEjercicio9.Font = new System.Drawing.Font("Arial", 12F);
+            this.btnEjercicio9.Location = new System.Drawing.Point(150, 660);
+            this.btnEjercicio9.Name = "btnEjercicio9";
+            this.btnEjercicio9.Size = new System.Drawing.Size(200, 50);
+            this.btnEjercicio9.TabIndex = 9;
+            this.btnEjercicio9.Text = "Ejercicio 9: Sistema Reservas";
+            this.btnEjercicio9.UseVisualStyleBackColor = false;
+            this.btnEjercicio9.Click += new System.EventHandler(this.btnEjercicio9_Click);
+            this.btnEjercicio9.Anchor = System.Windows.Forms.AnchorStyles.None;
+            // 
             // btnSalir
             // 
             this.btnSalir.BackColor = System.Drawing.Color.LightGray;
             this.btnSalir.Font = new System.Drawing.Font("Arial", 12F);
-            this.btnSalir.Location = new System.Drawing.Point(200, 530);
+            this.btnSalir.Location = new System.Drawing.Point(200, 730);
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(100, 40);
-            this.btnSalir.TabIndex = 7;
+            this.btnSalir.TabIndex = 10;
             this.btnSalir.Text = "Salir";
             this.btnSalir.UseVisualStyleBackColor = false;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
@@ -144,9 +186,12 @@ namespace PracticaArreglos.Forms
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(500, 600);
+            this.ClientSize = new System.Drawing.Size(500, 800);
             this.Controls.Add(this.lblDescripcion);
             this.Controls.Add(this.btnSalir);
+            this.Controls.Add(this.btnEjercicio9);
+            this.Controls.Add(this.btnEjercicio8);
+            this.Controls.Add(this.btnEjercicio7);
             this.Controls.Add(this.btnEjercicio6);
             this.Controls.Add(this.btnEjercicio5);
             this.Controls.Add(this.btnEjercicio4);
@@ -156,7 +201,7 @@ namespace PracticaArreglos.Forms
             this.Controls.Add(this.lblTitulo);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
             this.MaximizeBox = true;
-            this.MinimumSize = new System.Drawing.Size(500, 600);
+            this.MinimumSize = new System.Drawing.Size(500, 800);
             this.Name = "frmPrincipal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Práctica de Arreglos - Menú Principal";
@@ -171,6 +216,9 @@ namespace PracticaArreglos.Forms
         private System.Windows.Forms.Button btnEjercicio4;
         private System.Windows.Forms.Button btnEjercicio5;
         private System.Windows.Forms.Button btnEjercicio6;
+        private System.Windows.Forms.Button btnEjercicio7;
+        private System.Windows.Forms.Button btnEjercicio8;
+        private System.Windows.Forms.Button btnEjercicio9;
         private System.Windows.Forms.Button btnSalir;
         private System.Windows.Forms.Label lblDescripcion;
     }
